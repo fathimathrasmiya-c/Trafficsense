@@ -1,0 +1,5 @@
+<svg width="256" height="256" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="128" cy="128" r="120" fill="#2563EB"/>
+  <!-- Navigation Arrow Path -->
+  <path d="M128 50 L180 180 L128 150 L76 180 Z" fill="#FFFFFF"/>
+</svg>
