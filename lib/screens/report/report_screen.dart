@@ -154,7 +154,7 @@ class _ReportScreenState extends State<ReportScreen> {
                       height: 140,
                       width: double.infinity,
                       decoration: BoxDecoration(
-                        color: isDark ? Colors.white.withOpacity(0.05) : Colors.black.withOpacity(0.05),
+                        color: isDark ? Colors.white.withValues(alpha: 0.05) : Colors.black.withValues(alpha: 0.05),
                         border: Border.all(color: isDark ? Colors.white10 : Colors.black12),
                       ),
                       child: Stack(
@@ -187,7 +187,7 @@ class _ReportScreenState extends State<ReportScreen> {
                             decoration: BoxDecoration(
                               gradient: LinearGradient(
                                 colors: [
-                                  (isDark ? AppColors.backgroundDark : Colors.white).withOpacity(0.4),
+                                  (isDark ? AppColors.backgroundDark : Colors.white).withValues(alpha: 0.4),
                                   Colors.transparent,
                                 ],
                                 begin: Alignment.topCenter,
@@ -205,7 +205,7 @@ class _ReportScreenState extends State<ReportScreen> {
                                 borderRadius: BorderRadius.circular(10),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: AppColors.primary.withOpacity(0.3),
+                                    color: AppColors.primary.withValues(alpha: 0.3),
                                     blurRadius: 8,
                                     offset: const Offset(0, 2),
                                   ),
@@ -297,8 +297,8 @@ class _ReportScreenState extends State<ReportScreen> {
                         child: AnimatedContainer(
                           duration: const Duration(milliseconds: 200),
                           decoration: BoxDecoration(
-                            color: isSelected ? color.withOpacity(0.15) 
-                                : isDark ? Colors.white.withOpacity(0.05) : Colors.white,
+                            color: isSelected ? color.withValues(alpha: 0.15)
+                                : isDark ? Colors.white.withValues(alpha: 0.05) : Colors.white,
                             borderRadius: BorderRadius.circular(16),
                             border: Border.all(
                               color: isSelected ? color 
@@ -388,7 +388,7 @@ class _ReportScreenState extends State<ReportScreen> {
                     decoration: InputDecoration(
                       hintText: 'E.g. Two lanes blocked, expect delays...',
                       filled: true,
-                      fillColor: isDark ? Colors.white.withOpacity(0.05) : Colors.white,
+                      fillColor: isDark ? Colors.white.withValues(alpha: 0.05) : Colors.white,
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(16),
                         borderSide: BorderSide.none,

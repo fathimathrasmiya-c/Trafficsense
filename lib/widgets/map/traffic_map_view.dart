@@ -16,7 +16,7 @@ class TrafficMapView extends StatefulWidget {
 
 class _TrafficMapViewState extends State<TrafficMapView> {
   final MapController _mapController = MapController();
-  List<Marker> _markers = [];
+  final List<Marker> _markers = [];
   bool _firstLocationFix = false;
 
   @override
