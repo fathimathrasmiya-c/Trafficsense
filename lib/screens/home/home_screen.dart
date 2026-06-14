@@ -19,8 +19,6 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   late final AnimationController _fabController;
   late final Animation<double> _fabScale;
 
-  final List<Widget> _screens = [];
-
   @override
   void initState() {
     super.initState();
